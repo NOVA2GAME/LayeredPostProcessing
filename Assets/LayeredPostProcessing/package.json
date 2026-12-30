@@ -1,0 +1,24 @@
+{
+  "name": "cn.nova2.layeredpostprocessing",
+  "version": "1.0.0",
+  "displayName": "Nova LayeredPostProcessing",
+  "description": "面向 Unity 2022.3 + URP 14 的分层后处理插件，基于原生 URP Volume 组件与私有 SeedDepth 硬件深度提供单相机离屏特效独立 Bloom、独立调色、固定色调映射与可选屏幕空间热扭曲管线，确保同一特效在不同后处理配置的美术场景中表现一致。",
+  "unity": "2022.3",
+  "keywords": [
+    "urp",
+    "post-processing",
+    "bloom",
+    "vfx",
+    "distortion",
+    "layered-rendering",
+    "render-feature"
+  ],
+  "author": {
+    "name": "zsj",
+    "email": "76717757@qq.com",
+    "url": "https://www.nova2.cn"
+  },
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "14.0.11"
+  }
+}

@@ -1,0 +1,23 @@
+{
+    "name": "Nova.LayeredPostProcessingLab.Editor",
+    "rootNamespace": "Nova.LayeredPostProcessingLab.Editor",
+    "references": [
+        "Nova.LayeredPostProcessing",
+        "Nova.LayeredPostProcessing.Editor",
+        "Nova.LayeredPostProcessingLab",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Universal.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

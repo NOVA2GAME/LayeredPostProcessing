@@ -1,0 +1,125 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-4996493383612785879
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 900290126a9d7de42b0faa4b7a6d606c, type: 3}
+  m_Name: LayeredVFXToneMapping
+  m_EditorClassIdentifier: 
+  active: 1
+  Mode:
+    m_OverrideState: 1
+    m_Value: 1
+  SoftClipKnee:
+    m_OverrideState: 1
+    m_Value: 0.8
+--- !u!114 &-4387781490962610026
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: caa1c6cc81914b040ba8a31bd2989c4b, type: 3}
+  m_Name: LayeredVFXBloom
+  m_EditorClassIdentifier: 
+  active: 1
+  Intensity:
+    m_OverrideState: 1
+    m_Value: 0.85
+  Threshold:
+    m_OverrideState: 1
+    m_Value: 1
+  Scatter:
+    m_OverrideState: 1
+    m_Value: 0.7
+  Tint:
+    m_OverrideState: 1
+    m_Value: {r: 1, g: 1, b: 1, a: 1}
+  ClampMax:
+    m_OverrideState: 1
+    m_Value: 65472
+  HighQualityFiltering:
+    m_OverrideState: 1
+    m_Value: 1
+  Downscale:
+    m_OverrideState: 1
+    m_Value: 0
+  MaxIterations:
+    m_OverrideState: 1
+    m_Value: 5
+--- !u!114 &-424403231477683534
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 713f768ae63bb3e4a91d015c1073fb3a, type: 3}
+  m_Name: LayeredVFXColorAdjustments
+  m_EditorClassIdentifier: 
+  active: 1
+  PostExposure:
+    m_OverrideState: 0
+    m_Value: 0
+  Contrast:
+    m_OverrideState: 0
+    m_Value: 0
+  ColorFilter:
+    m_OverrideState: 0
+    m_Value: {r: 1, g: 1, b: 1, a: 1}
+  Saturation:
+    m_OverrideState: 0
+    m_Value: 0
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7fd9488000d3734a9e00ee676215985, type: 3}
+  m_Name: Lab_VFXVolumeProfile
+  m_EditorClassIdentifier: 
+  components:
+  - {fileID: -4387781490962610026}
+  - {fileID: -4996493383612785879}
+  - {fileID: 258595206305458911}
+  - {fileID: -424403231477683534}
+--- !u!114 &258595206305458911
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f00d2f869ffdd904683c0faf65f17dbb, type: 3}
+  m_Name: LayeredVFXDistortion
+  m_EditorClassIdentifier: 
+  active: 0
+  Scale:
+    m_OverrideState: 1
+    m_Value: 1
+  Target:
+    m_OverrideState: 1
+    m_Value: 0
+  MaxDistortionUV:
+    m_OverrideState: 1
+    m_Value: 0.04
+  DepthReject:
+    m_OverrideState: 1
+    m_Value: 1

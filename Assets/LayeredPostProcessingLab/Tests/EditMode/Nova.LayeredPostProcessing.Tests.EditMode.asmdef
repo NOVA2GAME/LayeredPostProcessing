@@ -1,0 +1,28 @@
+{
+    "name": "Nova.LayeredPostProcessing.Tests.EditMode",
+    "rootNamespace": "Nova.LayeredPostProcessing.Tests.EditMode",
+    "references": [
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "Nova.LayeredPostProcessing",
+        "Nova.LayeredPostProcessing.Editor",
+        "Nova.LayeredPostProcessingLab",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
